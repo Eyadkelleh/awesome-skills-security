@@ -492,6 +492,7 @@ To create your own skill collection for skills.sh:
 | Tool | Description |
 |:-----|:------------|
 | [x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) | X/Twitter OSINT skill — user lookup, follower extraction, engagement analysis, account monitoring. MCP server, REST API, 20 extraction tools. |
+| [imba-agent](https://github.com/IMBAwallet/agent-mcp) | MIT Agent Skill & hosted MCP servers for paid KYT blockchain address risk screening (`tron_usdt`, `eth`, `btc`) + Ed25519 prepaid spend-only cards & eSIMs (zero crypto-withdrawal endpoints) |
 
 ## Documentation and References
 
